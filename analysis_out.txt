@@ -1,0 +1,89 @@
+   car_level bus_level   controller  car_delay_mean  car_delay_mean_ci  bus_delay_mean  bus_delay_mean_ci  ped_delay_mean  ped_delay_mean_ci  person_delay  person_delay_ci  bus_travel_time_mean  bus_travel_time_mean_ci  car_throughput  car_throughput_ci  car_unfinished  car_unfinished_ci
+0      heavy      high     actuated            50.9                1.1            91.5                5.1            56.1                0.4          72.2              2.6                 311.6                      5.3          7107.0               75.2             0.0                0.0
+1      heavy      high        fixed            56.1                1.1           152.3                2.1            57.2                0.3         104.8              1.7                 370.4                      4.0          7107.2               75.3             0.0                0.0
+2      heavy      high  fixed_coord            52.1                1.2            81.8                1.5            57.2                0.6          67.8              0.9                 302.3                      2.4          7107.1               75.3             0.0                0.0
+3      heavy      high           mp            45.5                1.3            75.2                2.7            47.3                0.4          60.8              1.6                 295.6                      3.3          7107.1               75.2             0.0                0.0
+4      heavy      high       mp_bus            47.0                1.2            48.4                3.0            50.3                0.5          48.3              1.5                 270.2                      4.1          7107.1               75.2             0.0                0.0
+5      heavy       low     actuated            50.0                1.2            73.2                2.7            55.5                0.4          58.8              1.2                 297.1                      3.9          7103.9               72.7             0.0                0.0
+6      heavy       low        fixed            55.5                2.0           147.6                3.9            57.2                0.3          86.3              2.0                 369.1                      5.7          7104.1               72.5             0.0                0.0
+7      heavy       low  fixed_coord            52.3                2.1            77.8                2.1            57.2                0.6          61.7              0.9                 301.7                      3.7          7103.3               72.4             0.0                0.0
+8      heavy       low           mp            46.0                1.3            68.1                2.5            47.3                0.5          53.6              1.1                 292.2                      3.9          7104.2               72.5             0.0                0.0
+9      heavy       low       mp_bus            44.0                1.1            46.0                2.3            48.8                0.4          45.6              0.8                 271.0                      1.9          7104.2               72.5             0.0                0.0
+10     light      high     actuated            28.3                0.7            85.3                3.0            49.5                0.4          65.8              2.0                 307.1                      3.3          3893.7               46.4             0.0                0.0
+11     light      high        fixed            39.3                0.4           152.7                1.7            57.1                0.3         109.6              1.7                 372.1                      3.3          3893.9               46.2             0.0                0.0
+12     light      high  fixed_coord            32.4                0.3            81.7                0.9            57.2                0.6          66.0              0.9                 303.3                      2.4          3893.9               46.2             0.0                0.0
+13     light      high           mp            30.1                0.6            90.2                2.3            48.1                0.5          68.9              1.8                 311.8                      3.1          3893.8               46.3             0.0                0.0
+14     light      high       mp_bus            31.9                0.5            46.4                2.7            51.9                0.6          44.1              1.6                 269.6                      3.5          3893.8               46.2             0.0                0.0
+15     light       low     actuated            28.1                0.5            76.5                2.6            48.6                0.4          53.9              1.6                 297.6                      5.0          3890.2               47.8             0.0                0.0
+16     light       low        fixed            39.3                0.5           146.4                4.7            57.1                0.4          89.5              3.8                 365.1                      7.9          3890.2               47.8             0.0                0.0
+17     light       low  fixed_coord            32.4                0.4            76.9                2.2            57.2                0.6          57.6              1.5                 298.1                      4.3          3890.3               47.7             0.0                0.0
+18     light       low           mp            31.3                1.1            80.4                4.4            47.9                0.4          56.5              2.8                 301.8                      6.3          3890.2               47.8             0.0                0.0
+19     light       low       mp_bus            30.3                0.7            42.1                1.5            49.7                0.4          40.2              0.6                 264.8                      3.3          3890.4               47.8             0.0                0.0
+20    medium      high     actuated            35.9                0.7            90.9                2.3            52.1                0.4          68.7              2.2                 313.2                      2.1          5505.6               60.6             0.0                0.0
+21    medium      high        fixed            44.7                0.6           154.9                1.8            57.1                0.4         107.1              2.7                 374.7                      3.0          5505.6               60.6             0.0                0.0
+22    medium      high  fixed_coord            38.6                0.6            82.4                1.6            57.1                0.6          65.6              1.5                 304.7                      2.5          5505.7               60.8             0.0                0.0
+23    medium      high           mp            35.6                1.0            85.9                2.1            47.6                0.4          65.1              2.0                 308.1                      2.2          5505.7               60.8             0.0                0.0
+24    medium      high       mp_bus            37.1                1.0            49.7                1.3            51.1                0.6          46.2              0.8                 273.5                      2.1          5505.8               60.7             0.0                0.0
+25    medium       low     actuated            35.5                0.6            77.3                2.1            51.8                0.5          54.9              1.1                 299.8                      4.0          5507.7               63.7             0.0                0.0
+26    medium       low        fixed            44.7                0.4           147.1                2.8            57.2                0.4          86.4              2.4                 367.5                      5.1          5507.8               63.7             0.0                0.0
+27    medium       low  fixed_coord            38.5                0.4            77.7                2.3            57.2                0.6          57.5              1.3                 300.1                      4.3          5507.8               63.7             0.0                0.0
+28    medium       low           mp            35.4                0.5            72.8                1.6            47.5                0.4          52.3              0.6                 295.5                      3.3          5507.8               63.7             0.0                0.0
+29    medium       low       mp_bus            34.5                0.6            45.4                3.2            49.2                0.6          41.8              1.0                 268.9                      4.5          5507.7               63.7             0.0                0.0
+   hyp car_level    bus_level                        comparison                   metric  mean_diff       p test  p_holm
+0   H1     light          low                        mp - fixed        car delay (s/veh)    -8.0098  0.0020    W  0.0273
+1   H1     light          low                  mp - fixed_coord        car delay (s/veh)    -1.0707  0.0748    t  0.2245
+2   H1     light          low                     mp - actuated        car delay (s/veh)     3.2285  0.0000    t  0.0008
+3   H1     light          low                       mp - mp_bus        car delay (s/veh)     1.0231  0.0459    t  0.1837
+4   H2     light          low                       mp - mp_bus        bus delay (s/bus)    38.2717  0.0000    t  0.0000
+5   H3     light          low                    mp_bus - fixed  person delay (s/person)   -49.3089  0.0000    t  0.0000
+6   H3     light          low              mp_bus - fixed_coord  person delay (s/person)   -17.4080  0.0020    W  0.0273
+7   H3     light          low                 mp_bus - actuated  person delay (s/person)   -13.6894  0.0000    t  0.0000
+8   H3     light          low                       mp_bus - mp  person delay (s/person)   -16.3211  0.0000    t  0.0000
+9   H1     light         high                        mp - fixed        car delay (s/veh)    -9.2083  0.0000    t  0.0000
+10  H1     light         high                  mp - fixed_coord        car delay (s/veh)    -2.2679  0.0000    t  0.0004
+11  H1     light         high                     mp - actuated        car delay (s/veh)     1.8248  0.0010    t  0.0147
+12  H1     light         high                       mp - mp_bus        car delay (s/veh)    -1.8064  0.0001    t  0.0012
+13  H2     light         high                       mp - mp_bus        bus delay (s/bus)    43.7922  0.0000    t  0.0000
+14  H3     light         high                    mp_bus - fixed  person delay (s/person)   -65.5528  0.0000    t  0.0000
+15  H3     light         high              mp_bus - fixed_coord  person delay (s/person)   -21.9405  0.0000    t  0.0000
+16  H3     light         high                 mp_bus - actuated  person delay (s/person)   -21.7744  0.0000    t  0.0000
+17  H3     light         high                       mp_bus - mp  person delay (s/person)   -24.8570  0.0000    t  0.0000
+18  H1    medium          low                        mp - fixed        car delay (s/veh)    -9.2508  0.0000    t  0.0000
+19  H1    medium          low                  mp - fixed_coord        car delay (s/veh)    -3.1134  0.0000    t  0.0000
+20  H1    medium          low                     mp - actuated        car delay (s/veh)    -0.0659  0.8406    t  1.0000
+21  H1    medium          low                       mp - mp_bus        car delay (s/veh)     0.8978  0.0195    t  0.0973
+22  H2    medium          low                       mp - mp_bus        bus delay (s/bus)    27.4758  0.0000    t  0.0000
+23  H3    medium          low                    mp_bus - fixed  person delay (s/person)   -44.5753  0.0000    t  0.0000
+24  H3    medium          low              mp_bus - fixed_coord  person delay (s/person)   -15.7012  0.0000    t  0.0000
+25  H3    medium          low                 mp_bus - actuated  person delay (s/person)   -13.1206  0.0000    t  0.0000
+26  H3    medium          low                       mp_bus - mp  person delay (s/person)   -10.4498  0.0000    t  0.0000
+27  H1    medium         high                        mp - fixed        car delay (s/veh)    -9.1525  0.0000    t  0.0000
+28  H1    medium         high                  mp - fixed_coord        car delay (s/veh)    -2.9784  0.0002    t  0.0034
+29  H1    medium         high                     mp - actuated        car delay (s/veh)    -0.3360  0.5069    t  1.0000
+30  H1    medium         high                       mp - mp_bus        car delay (s/veh)    -1.5019  0.0087    t  0.0670
+31  H2    medium         high                       mp - mp_bus        bus delay (s/bus)    36.1763  0.0000    t  0.0000
+32  H3    medium         high                    mp_bus - fixed  person delay (s/person)   -60.8651  0.0000    t  0.0000
+33  H3    medium         high              mp_bus - fixed_coord  person delay (s/person)   -19.3383  0.0000    t  0.0000
+34  H3    medium         high                 mp_bus - actuated  person delay (s/person)   -22.4508  0.0020    W  0.0273
+35  H3    medium         high                       mp_bus - mp  person delay (s/person)   -18.8631  0.0000    t  0.0000
+36  H1     heavy          low                        mp - fixed        car delay (s/veh)    -9.5137  0.0000    t  0.0000
+37  H1     heavy          low                  mp - fixed_coord        car delay (s/veh)    -6.2823  0.0001    t  0.0020
+38  H1     heavy          low                     mp - actuated        car delay (s/veh)    -3.9962  0.0001    t  0.0019
+39  H1     heavy          low                       mp - mp_bus        car delay (s/veh)     2.0506  0.0138    t  0.0827
+40  H2     heavy          low                       mp - mp_bus        bus delay (s/bus)    22.0977  0.0000    t  0.0000
+41  H3     heavy          low                    mp_bus - fixed  person delay (s/person)   -40.7115  0.0000    t  0.0000
+42  H3     heavy          low              mp_bus - fixed_coord  person delay (s/person)   -16.1339  0.0000    t  0.0000
+43  H3     heavy          low                 mp_bus - actuated  person delay (s/person)   -13.2504  0.0000    t  0.0000
+44  H3     heavy          low                       mp_bus - mp  person delay (s/person)    -8.0139  0.0000    t  0.0000
+45  H1     heavy         high                        mp - fixed        car delay (s/veh)   -10.6342  0.0000    t  0.0000
+46  H1     heavy         high                  mp - fixed_coord        car delay (s/veh)    -6.6495  0.0020    W  0.0273
+47  H1     heavy         high                     mp - actuated        car delay (s/veh)    -5.4368  0.0000    t  0.0001
+48  H1     heavy         high                       mp - mp_bus        car delay (s/veh)    -1.5616  0.0084    t  0.0670
+49  H2     heavy         high                       mp - mp_bus        bus delay (s/bus)    26.7469  0.0000    t  0.0000
+50  H3     heavy         high                    mp_bus - fixed  person delay (s/person)   -56.5853  0.0000    t  0.0000
+51  H3     heavy         high              mp_bus - fixed_coord  person delay (s/person)   -19.5940  0.0000    t  0.0000
+52  H3     heavy         high                 mp_bus - actuated  person delay (s/person)   -23.9280  0.0000    t  0.0000
+53  H3     heavy         high                       mp_bus - mp  person delay (s/person)   -12.5132  0.0020    W  0.0273
+54  H4     light  high vs low  advantage(high) - advantage(low)  person delay (s/person)     8.5359  0.0003    t  0.0052
+55  H4    medium  high vs low  advantage(high) - advantage(low)  person delay (s/person)     8.4132  0.0000    t  0.0000
+56  H4     heavy  high vs low  advantage(high) - advantage(low)  person delay (s/person)     4.4993  0.0020    t  0.0273

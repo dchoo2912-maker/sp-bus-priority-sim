@@ -1,0 +1,11 @@
+<additional>
+  <busStop id="bs1_2" lane="195270960#3_3" startPos="145.8" endPos="184.1" friendlyPos="true"/>
+  <busStop id="bs-1_8" lane="952254395_4" startPos="5.2" endPos="45.2" friendlyPos="true"/>
+  <busStop id="bs-1_4" lane="262851657#0_3" startPos="319.5" endPos="357.4" friendlyPos="true"/>
+  <busStop id="bs1_1" lane="634284802#1_3" startPos="0.0" endPos="0.2" friendlyPos="true"/>
+  <busStop id="bs-1_5" lane="284347438#2_3" startPos="0.0" endPos="29.0" friendlyPos="true"/>
+  <busStop id="bs1_0" lane="705027596#6_3" startPos="17.4" endPos="57.4" friendlyPos="true"/>
+  <busStop id="bs1_3" lane="705027596#6_3" startPos="35.9" endPos="68.4" friendlyPos="true"/>
+  <busStop id="bs-1_6" lane="280118519#5_3" startPos="39.3" endPos="76.4" friendlyPos="true"/>
+  <busStop id="bs-1_7" lane="280118519#5_3" startPos="39.3" endPos="76.4" friendlyPos="true"/>
+</additional>

@@ -1,0 +1,8 @@
+                      car_delay_mean  ...  person_delay
+bus_level controller                  ...              
+high      mp                    31.8  ...          86.1
+          mp_bus                43.5  ...          58.6
+low       mp                    34.8  ...          63.9
+          mp_bus                44.5  ...          51.5
+
+[4 rows x 4 columns]
