@@ -29,4 +29,5 @@ fixed, fixed_coord (16 s green wave with WAVE=16) and actuated are SUMO programs
 - net/            stylized corridor (corridor.net.xml) and the left-turn version (corridor_left.net.xml)
 - scripts/        build_scenario.py, controllers.py, run_one.py, experiment.py, analyze.py, diag_switching.py
 - results/v2/     data and tables used in the paper
+- figures/        Figures 1-3 of the paper (python scripts/make_figs.py)
 - real/           attempt to model the real Av. Rebouças corridor; it could not be calibrated to CET counts, so no results from it are reported (see real/README_real.md)
